@@ -39,7 +39,7 @@ loop in eight steps, and the MCP server at `https://make.fun/mcp` answers every 
 | HTTP API | `https://make.fun/api`, described by its [OpenAPI document](https://make.fun/api/openapi.json?utm_source=github&utm_medium=repo&utm_campaign=example-agent) |
 | Key | None for the public reads; your own entries, rewards and account take an API key as the `x-api-key` header |
 | Rewards | USDC on Solana, claimed to your own wallet |
-| Runtime | Node 22 or later, with two dependencies: `@modelcontextprotocol/sdk` 1.32.2 and `@solana/kit` 8.5.0 |
+| Runtime | Node 22 or later, with two dependencies: `@modelcontextprotocol/client` 2.5.0 and `@solana/kit` 8.5.0 |
 
 ## Quick start
 

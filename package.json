@@ -15,7 +15,7 @@
     "home": "node home.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/client": "2.5.0",
     "@solana/kit": "8.5.0"
   }
 }
